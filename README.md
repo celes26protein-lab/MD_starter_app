@@ -44,7 +44,7 @@ The page makes no network requests and sends nothing anywhere; its security head
 
 ## License
 
-Free for **non-commercial research and education**. Commercial use, hosting or distributing copies, and distributing modified versions need the author's written permission. See [LICENSE](LICENSE). Output you produce with the tool (commands, `.mdp` files, notebooks, statistics, figures) may be used freely, including in publications; please acknowledge "MD Starter".
+Free for **research and education**. Commercial use, hosting or distributing copies, and distributing modified versions need the author's written permission. See [LICENSE](LICENSE). Output you produce with the tool (commands, `.mdp` files, notebooks, statistics, figures) may be used freely, including in publications; please acknowledge "MD Starter".
 
 GROMACS is a separate project with its own license. This tool is independent and not affiliated with or endorsed by the GROMACS project.
 
@@ -67,4 +67,4 @@ Copyright (c) 2026 Celeste protein laboratory.
 
 ページはブラウザの中だけで動き、入力したファイルをどこにも送りません（Colabでの計算は別のステップで、そこでは構造がGoogleに上がります）。
 
-ライセンスは、非営利の研究・教育目的なら無料です。
+ライセンス:非営利の研究・教育目的は無料です。
