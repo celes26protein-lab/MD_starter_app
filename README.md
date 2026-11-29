@@ -44,7 +44,9 @@ The page makes no network requests and sends nothing anywhere; its security head
 
 ## License
 
-Free for **research and education**. Commercial use, hosting or distributing copies, and distributing modified versions need the author's written permission. See [LICENSE](LICENSE). Output you produce with the tool (commands, `.mdp` files, notebooks, statistics, figures) may be used freely, including in publications; please acknowledge "MD Starter".
+[Business Source License 1.1](https://github.com/celes26protein-lab/MD_starter_app/blob/main/LICENSE): free for personal, academic, research, educational and evaluation use. Not for redistribution as a hosted or managed service before the Change Date. On the **Change Date (2030-11-29)** the license converts to **Apache License 2.0**. See [LICENSE](https://github.com/celes26protein-lab/MD_starter_app/blob/main/LICENSE) for the exact terms. For a commercial license, contact celes26protein@gmail.com.
+
+Output you produce with the tool (commands, `.mdp` files, notebooks, statistics, figures) is yours and may be used freely, including in publications; please acknowledge "MD Starter".
 
 GROMACS is a separate project with its own license. This tool is independent and not affiliated with or endorsed by the GROMACS project.
 
@@ -56,7 +58,7 @@ Copyright (c) 2026 Celeste protein laboratory.
 
 **GROMACSの専門家でなくても、分子動力学（MD）の準備から結果の比較までできるWebページです。**
 
-使うページ: https://md-starter-app.celes26protein-lab.workers.dev/
+MDのコマンドツールと解析ツール: https://md-starter-app.celes26protein-lab.workers.dev/
 
 1. **Structure**: PDBファイルを読み込むと、中身の要約と、最初のシミュレーションで問題になりやすい点（リガンド、欠損、鎖の切れ目など）の警告が出ます。
 2. **Settings**: 実行環境（Google Colab、Linux/WSL、macOS）と設定、レプリケートの本数を選びます。乱数のシードは自動で入ります。
@@ -65,6 +67,6 @@ Copyright (c) 2026 Celeste protein laboratory.
 
 統計は、フレームではなく**レプリケート（シードを変えた独立の計算）**を単位にしています。1回の計算のフレームは強く相関しているので、全フレームをまとめて検定すると、p値が不当に小さくなるためです。
 
-ページはブラウザの中だけで動き、入力したファイルをどこにも送りません（Colabでの計算は別のステップで、そこでは構造がGoogleに上がります）。
+ページはブラウザの中だけで動き、入力したファイルはどこにも送信されません。（Google ColabでのMD計算では、Driveに保存したpdbのファイルやxvgのファイルがgoogle driveに残ります）。
 
-ライセンス:非営利の研究・教育目的は無料です。
+ライセンスは Business Source License 1.1 です。個人・学術・評価の利用は無料で、2030-11-29 に Apache License 2.0 に切り替わります。
