@@ -19,7 +19,7 @@ Nothing to install. Everything on the page runs in your own browser; your files 
 
 The **Guide** tab explains Google Colab, what a replicate is, how to compare two conditions, how to resume an interrupted run, and what to do about common errors. Small **?** links on each screen jump to the right part.
 
-<img src="docs/workflow.png" alt="Example bar chart made from synthetic sample data" width="83%">
+<img src="docs/workflow.png" alt="Example bar chart made from synthetic sample data" width="100%">
 
 ## What makes the statistics different
 
