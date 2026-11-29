@@ -1,6 +1,6 @@
-# MD Starter
+# MD Starter for researchers
 
-**Set up a GROMACS molecular dynamics run, and compare the results, without being a GROMACS specialist.**
+**Set up a GROMACS molecular dynamics run, and compare the results.**
 
 **Use it here: https://md-starter-app.celes26protein-lab.workers.dev/**
 
@@ -10,7 +10,7 @@ Nothing to install. Everything on the page runs in your own browser; your files 
 
 ## How to use it (4 steps)
 
-| Step | What you do | What you get |
+| Step | Input | Output |
 |---|---|---|
 | **1. Structure** | Load a PDB file. | A summary of what is in it, and warnings about things that usually break a first simulation (ligands, missing atoms, chain breaks, ...). |
 | **2. Settings** | Choose where to run (Google Colab, Linux/WSL or macOS), the simulation settings, and the number of replicates. | Sensible defaults for a small protein in water, random seeds filled in, a run-time estimate. |
@@ -18,6 +18,8 @@ Nothing to install. Everything on the page runs in your own browser; your files 
 | **4. Statistics** | Drop the `.xvg` result files into the page. | Graphs, replicate-level statistics, convergence checks, a draft interpretation, and a black-and-white bar chart you can download. |
 
 The **Guide** tab explains Google Colab, what a replicate is, how to compare two conditions, how to resume an interrupted run, and what to do about common errors. Small **?** links on each screen jump to the right part.
+
+<img src="docs/workflow.png" alt="Example bar chart made from synthetic sample data" width="38%">
 
 ## What makes the statistics different
 
@@ -32,36 +34,13 @@ Frames from one simulation are strongly correlated, so testing thousands of fram
 
 Figures are exported as black-and-white SVG or PNG, with no grid lines, ready for a paper.
 
-<img src="docs/example_barplot.png" alt="Example bar chart made from synthetic sample data" width="40%">
+<img src="docs/example_barplot.png" alt="Example bar chart made from synthetic sample data" width="38%">
 
 *Example from the built-in synthetic sample data (not real results).*
 
 ## Privacy
 
 The page makes no network requests and sends nothing anywhere; its security headers block them. Running a simulation in Google Colab is a separate step: there your structure goes to Google, and with Drive saving on, your files are stored on your Google Drive.
-
-## For developers
-
-```
-src/app.src.html   page template (HTML and CSS)
-src/logic.js       command and .mdp generation (from gmx-gen; seed options added)
-src/pdb.js         PDB parsing and checks
-src/plan.js        replicate plan, seeds, run-time estimate, settings warnings
-src/envout.js      Colab notebook, run script, .xvg analysis commands
-src/stats.js       statistics (t, F, power, block averaging, Holm, FDR, parsers)
-src/charts.js      SVG charts
-src/ui.js, src/ui_stats.js   screens and event handling
-test/              tests for the command generator
-build.py           builds the single-file page into dist/index.html
-dist/              the built page and its security headers (_headers)
-```
-
-```
-python3 build.py                    # writes dist/index.html
-node --test test/logic.test.js      # Node 18 or later
-```
-
-The built page is one file with no external files or libraries, so it can be served from any static host.
 
 ## License
 
@@ -73,7 +52,7 @@ Copyright (c) 2026 Celeste protein laboratory.
 
 ---
 
-## 日本語の説明
+## Japanese version 日本語の説明
 
 **GROMACSの専門家でなくても、分子動力学（MD）の準備から結果の比較までできるWebページです。**
 
