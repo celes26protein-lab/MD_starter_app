@@ -1,26 +1,19 @@
-MD Starter - License (research and education use)
+Parameters
 
-Copyright (c) 2026 Celeste protein laboratory. All rights reserved except as stated below.
+Licensor:             Celeste protein laboratory
 
-1. Permitted use
-   You may use this software free of charge for non-commercial research and
-   education, for example by opening it in a web browser.
+Licensed Work:        MD Starter
+                      The Licensed Work is (c) 2026 Celeste protein laboratory.
 
-2. Not permitted without the author's written permission
-   - commercial use, including use inside a paid product or service;
-   - copying the source code to host or distribute it, or distributing modified versions;
-   - removing or changing this notice.
+Additional Use Grant: You may make production use of the Licensed Work for personal, academic, research, educational and evaluation purposes. You may not offer the Licensed Work, or a work derived from it, to third parties as a hosted or managed service, or use it in a product or service that competes with the Licensor's offering of the Licensed Work. Commands, .mdp files, notebooks, statistics, figures and other output that you produce with the Licensed Work are yours and may be used freely, including in publications.
 
-3. Output
-   Commands, .mdp files, notebooks, statistics and figures that you produce with this
-   tool belong to you and may be used freely, including in publications. When you
-   publish results obtained with it, please acknowledge "MD Starter".
+Change Date:          2030-11-29
 
-4. No warranty
-   The software is provided "as is", without warranty of any kind. Check all generated
-   commands and all results yourself before relying on them. The author is not liable
-   for any damage or loss arising from its use.
+Change License:       Apache License, Version 2.0
 
-5. Third parties
-   GROMACS is a separate project with its own license. This tool is independent and
-   is not affiliated with or endorsed by the GROMACS project.
+------------------------------------------------------------------------------
+TO COMPLETE THIS FILE: replace this paragraph with the unmodified text of the
+Business Source License 1.1 (copy it from the LICENSE of md_stats_app, or from
+https://mariadb.com/bsl11/), and keep the Parameters above it. Do not edit the
+license text itself.
+------------------------------------------------------------------------------
