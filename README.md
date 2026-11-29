@@ -34,7 +34,7 @@ Frames from one simulation are strongly correlated, so testing thousands of fram
 
 Figures are exported as black-and-white SVG or PNG, with no grid lines, ready for a paper.
 
-<img src="docs/example_barplot.png" alt="Example bar chart made from synthetic sample data" width="67%">
+<img src="docs/example_barplot.png">
 
 *Example from the built-in synthetic sample data (not real results).*
 
