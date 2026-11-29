@@ -19,7 +19,7 @@ Nothing to install. Everything on the page runs in your own browser; your files 
 
 The **Guide** tab explains Google Colab, what a replicate is, how to compare two conditions, how to resume an interrupted run, and what to do about common errors. Small **?** links on each screen jump to the right part.
 
-<img src="docs/workflow.png" alt="Example bar chart made from synthetic sample data" width="38%">
+<img src="docs/workflow.png" alt="Example bar chart made from synthetic sample data" width="83%">
 
 ## What makes the statistics different
 
@@ -34,7 +34,7 @@ Frames from one simulation are strongly correlated, so testing thousands of fram
 
 Figures are exported as black-and-white SVG or PNG, with no grid lines, ready for a paper.
 
-<img src="docs/example_barplot.png">
+<img src="docs/example_barplot.png" alt="Example bar chart made from synthetic sample data" width="38%">
 
 *Example from the built-in synthetic sample data (not real results).*
 
