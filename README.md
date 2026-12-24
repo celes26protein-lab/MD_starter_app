@@ -44,7 +44,7 @@ The page makes no network requests and sends nothing anywhere; its security head
 
 ## License
 
-[Business Source License 1.1](https://github.com/celes26protein-lab/MD_starter_app/blob/main/LICENSE): free for personal, academic, research, educational and evaluation use. Not for redistribution as a hosted or managed service before the Change Date. On the **Change Date (2030-11-29)** the license converts to **Apache License 2.0**. See [LICENSE](https://github.com/celes26protein-lab/MD_starter_app/blob/main/LICENSE) for the exact terms. For a commercial license, contact celes26protein@gmail.com.
+[Business Source License 1.1]: free for personal, academic, research, educational and evaluation use. Not for redistribution as a hosted or managed service before the Change Date. On the **Change Date (2030-11-29)** the license converts to **Apache License 2.0**. See [LICENSE]for the exact terms. For a commercial license, contact celes26protein@gmail.com.
 
 Output you produce with the tool (commands, `.mdp` files, notebooks, statistics, figures) is yours and may be used freely, including in publications; please acknowledge "MD Starter".
 
