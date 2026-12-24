@@ -44,11 +44,13 @@ The page makes no network requests and sends nothing anywhere; its security head
 
 ## License
 
-[Business Source License 1.1]: free for personal, academic, research, educational and evaluation use. Not for redistribution as a hosted or managed service before the Change Date. On the **Change Date (2030-11-29)** the license converts to **Apache License 2.0**. See [LICENSE]for the exact terms. For a commercial license, contact celes26protein@gmail.com.
+[Business Source License 1.1](LICENSE). **Free to use for research,
+teaching and internal work, including in companies.** What is not allowed
+before the Change Date is selling the tool, bundling it into a product you
+sell, or running it as a hosted service for others. On 2030-11-29 the
+licence converts to Apache License 2.0.
 
-Output you produce with the tool (commands, `.mdp` files, notebooks, statistics, figures) is yours and may be used freely, including in publications; please acknowledge "MD Starter".
-
-GROMACS is a separate project with its own license. This tool is independent and not affiliated with or endorsed by the GROMACS project.
+Output you produce with the tool is yours.
 
 Copyright (c) 2026 Celeste protein laboratory.
 
